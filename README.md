@@ -1,4 +1,3 @@
-📄 فایل README.md کامل برای ریپازیتوری
 markdown
 # 🛒 Smart Store Management Panel
 
