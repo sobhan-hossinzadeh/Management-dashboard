@@ -50,6 +50,7 @@ markdown
 ---
 
 ## 📁 Project Structure
+```bash
 Smart-Store-Management-Panel/
 │
 ├── main.py # Main application file
@@ -63,7 +64,7 @@ Smart-Store-Management-Panel/
 ├── requirements.txt # Python dependencies
 └── README.md # Project documentation
 
-text
+```
 
 ---
 
