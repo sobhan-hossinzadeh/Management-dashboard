@@ -1,5 +1,5 @@
 markdown
-# 🛒 Smart Store Management Panel
+# 🛒 Management Dashboard
 
 <div dir="rtl">
 
@@ -52,7 +52,7 @@ markdown
 ## 📁 Project Structure
 Smart-Store-Management-Panel/
 │
-├── app.py # Main application file
+├── main.py # Main application file
 ├── database/
 │ ├── my_data.py # Database class & connection
 │ └── my_database.db # SQLite database file
@@ -86,11 +86,10 @@ pip install -r requirements.txt
 bash
 streamlit run app.py
 📸 Screenshots
-[ اینجا اسکرین‌شات‌های پروژه خود را اضافه کنید ]
+```
 
-می‌توانید اسکرین‌شات‌های زیر را اضافه کنید:
+<img width="1680" height="629" alt="Screenshot 2026-06-13 at 12 30 30 AM" src="https://github.com/user-attachments/assets/d19620bc-ef8f-4964-af01-841728db4f91" />
 
-صفحه ورود
 
 داشبورد اصلی با کارت‌های KPI و نمودارها
 
