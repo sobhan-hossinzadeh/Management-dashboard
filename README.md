@@ -36,7 +36,7 @@ markdown
 ---
 
 ## 🛠️ Tech Stack
-
+```bash
 | Technology | Usage |
 |------------|-------|
 | Python 3.10+ | Core language |
@@ -46,7 +46,7 @@ markdown
 | Matplotlib | Charts & visualization |
 | jdatetime | Jalali date conversion |
 | Plotly (optional) | Interactive charts |
-
+```
 ---
 
 ## 📁 Project Structure
@@ -90,7 +90,7 @@ streamlit run app.py
 ```
 ---
 
-##📸 Screenshots
+## 📸 Screenshots
 ###login
 <img width="1680" height="629" alt="Screenshot 2026-06-13 at 12 30 30 AM" src="https://github.com/user-attachments/assets/d19620bc-ef8f-4964-af01-841728db4f91" />
 ###The main dashboard
@@ -99,7 +99,8 @@ streamlit run app.py
 
 ---
 
-##👥 User Roles
+## 👥 User Roles
+```bash
 Role	Permissions
 Programmer (role_id=1)	Full access: dashboard, add/edit/delete all data, CSV upload, user management
 Admin (role_id=2)	Same as Programmer
@@ -108,10 +109,11 @@ Default login (after first run):
 Username: admin
 Password: admin123
 (You can change this in the database)
-
+```
 ---
 
-##📊 Dashboard Features
+## 📊 Dashboard Features
+```bash
 KPIs: Total sales, purchases, profit, customers, products, stock
 
 Charts: Monthly sales, payment methods, sales vs purchase comparison
@@ -125,8 +127,10 @@ Low Stock Alerts (configurable threshold)
 Recent Invoices table
 
 User Performance chart
+```
 ---
-##📥 CSV Import Format Examples
+## 📥 CSV Import Format Examples
+```bash
 Products.csv
 csv
 name,sku,buy_price,sell_price,stock,status
@@ -136,7 +140,10 @@ Customers.csv
 csv
 full_name,phone,national_code,email
 علی رضایی,09123456789,0012345678,ali@example.com
-🧪 Future Improvements (Roadmap)
+```
+---
+## 🧪 Future Improvements (Roadmap)
+```bash
 Multi-language support (English/Persian toggle)
 
 Dark/Light theme switcher
@@ -150,26 +157,27 @@ Email/SMS notification for low stock
 REST API with FastAPI
 
 Docker deployment
+```
 ---
 
 
-🤝 Contributing
+### 🤝 Contributing
 Contributions, issues, and feature requests are welcome!
 Feel free to check the issues page.
 ---
 
-📧 Contact
+### 📧 Contact
 Developer: سبحان (Sobhan)
-Email: your-email@example.com
-GitHub: YOUR_USERNAME
+Email: sobhan.h.2005@gmail.com
+GitHub: sobhan-hossinzadeh
 ---
 
-📜 License
+### 📜 License
 This project is licensed under the MIT License - see the LICENSE file for details.
 ---
 
 <div dir="rtl">
-🙏 تشکر و قدردانی
 با تشکر از همه ابزارهای متن‌بازی که ساخت این پروژه را ممکن کردند.
 
-</div> ```
+</div> 
+
