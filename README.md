@@ -85,23 +85,20 @@ pip install -r requirements.txt
 4. Run the application
 bash
 streamlit run app.py
-📸 Screenshots
+
 ```
+---
 
+##📸 Screenshots
+###login
 <img width="1680" height="629" alt="Screenshot 2026-06-13 at 12 30 30 AM" src="https://github.com/user-attachments/assets/d19620bc-ef8f-4964-af01-841728db4f91" />
+###The main dashboard
+...
+...
 
+---
 
-داشبورد اصلی با کارت‌های KPI و نمودارها
-
-صفحه مدیریت محصولات
-
-صفحه ثبت فاکتور فروش
-
-صفحه آپلود CSV
-
-تاریخچه ورود کاربران
-
-👥 User Roles
+##👥 User Roles
 Role	Permissions
 Programmer (role_id=1)	Full access: dashboard, add/edit/delete all data, CSV upload, user management
 Admin (role_id=2)	Same as Programmer
@@ -111,7 +108,9 @@ Username: admin
 Password: admin123
 (You can change this in the database)
 
-📊 Dashboard Features
+---
+
+##📊 Dashboard Features
 KPIs: Total sales, purchases, profit, customers, products, stock
 
 Charts: Monthly sales, payment methods, sales vs purchase comparison
@@ -125,8 +124,8 @@ Low Stock Alerts (configurable threshold)
 Recent Invoices table
 
 User Performance chart
-
-📥 CSV Import Format Examples
+---
+##📥 CSV Import Format Examples
 Products.csv
 csv
 name,sku,buy_price,sell_price,stock,status
@@ -150,18 +149,23 @@ Email/SMS notification for low stock
 REST API with FastAPI
 
 Docker deployment
+---
+
 
 🤝 Contributing
 Contributions, issues, and feature requests are welcome!
 Feel free to check the issues page.
+---
 
 📧 Contact
 Developer: سبحان (Sobhan)
 Email: your-email@example.com
 GitHub: YOUR_USERNAME
+---
 
 📜 License
 This project is licensed under the MIT License - see the LICENSE file for details.
+---
 
 <div dir="rtl">
 🙏 تشکر و قدردانی
