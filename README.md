@@ -167,9 +167,10 @@ Feel free to check the issues page.
 ---
 
 ### 📧 Contact
-Developer: سبحان (Sobhan)
+Developer: سبحان (Sobhan) 
 Email: sobhan.h.2005@gmail.com
-GitHub: sobhan-hossinzadeh
+GitHub: sobhan05h
+
 ---
 
 ### 📜 License
